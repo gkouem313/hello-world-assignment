@@ -1,0 +1,19 @@
+{
+    "name": "gkoulias/atm-simulation",
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ATM\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ATM\\Tests\\": "tests/"
+        }
+    }
+}
